@@ -1,13 +1,63 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Music Blog</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Music Blog</title>
+<meta name="description" content="Music blog." />
+<style>
+  :root{
+    --ink:#0b1026; --paper:#f4f1e8; --blue:#1b2a6b; --blue2:#2e4bd7;
+    --accent:#ffcf3f; --red:#e23b3b; --muted:#5a5f7a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink)}
+  header{
+    background:linear-gradient(160deg,var(--blue) 0%,var(--blue2) 70%,#4a6cf7 100%);
+    color:#fff;padding:64px 24px 48px;border-bottom:6px solid var(--accent);
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  .pom{width:18px;height:18px;border-radius:50%;background:var(--red);display:inline-block;
+       box-shadow:0 0 0 3px rgba(255,255,255,.25);vertical-align:middle;margin-right:10px}
+  h1{font-size:clamp(44px,9vw,76px);margin:0;letter-spacing:-1px;line-height:1}
+  .tag{font-style:italic;opacity:.9;margin-top:14px;font-size:19px;max-width:34em}
+  main{padding:40px 0 80px}
+  article{padding:28px 0;border-bottom:1px solid #ddd6c4}
+  .meta{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.12em;
+        text-transform:uppercase;color:var(--muted)}
+  .meta b{color:var(--blue2)}
+  h2{font-size:32px;margin:8px 0 4px;line-height:1.15}
+  h2 a{color:var(--ink);text-decoration:none}
+  h2 a:hover{color:var(--blue2)}
+  .artist{font-style:italic;color:var(--muted);margin:0 0 12px;font-size:18px}
+  p{font-size:18px;line-height:1.65;margin:0 0 12px}
+  .verdict{display:inline-block;font-family:ui-monospace,Menlo,monospace;font-size:12px;
+           background:var(--ink);color:var(--accent);padding:4px 10px;border-radius:999px;
+           letter-spacing:.08em;text-transform:uppercase}
+  footer{padding:32px 0 56px;color:var(--muted);font-style:italic}
+  a{color:var(--blue2)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1><span class="pom"></span>Music Blog</h1>
+    <p class="tag">Music blog.</p>
+  </div>
+</header>
+<main class="wrap" id="posts"></main>
+<footer class="wrap">Written by a person. Updated when something actually lands.</footer>
+<script src="posts.js"></script>
+<script>
+  const el = document.getElementById('posts');
+  el.innerHTML = POSTS.map(p => `
+    <article>
+      <div class="meta">${p.date} &middot; via <b>${p.source}</b></div>
+      <h2>${p.title}</h2>
+      <p class="artist">${p.artist}</p>
+      ${p.body.map(t => `<p>${t}</p>`).join('')}
+      ${p.verdict ? `<span class="verdict">${p.verdict}</span>` : ''}
+    </article>`).join('');
+</script>
+</body>
 </html>
