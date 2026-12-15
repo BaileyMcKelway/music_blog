@@ -1,33 +1,35 @@
-// Fake text for now. Replace with real posts when ready.
+// Dummy text.
 const POSTS = [
   {
-    date: "2026-12-14",
-    title: "Lorem Ipsum Dolor",
-    artist: "Sit Amet",
-    source: "Consectetur",
+    date: "Lorem ipsum",
+    title: "Lorem ipsum dolor sit amet",
+    artist: "Consectetur adipiscing elit",
+    source: "Sed do eiusmod",
     body: [
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
     ],
     verdict: "Lorem"
   },
   {
-    date: "2026-12-13",
-    title: "Excepteur Sint Occaecat",
-    artist: "Cupidatat Non",
-    source: "Proident",
+    date: "Dolor sit amet",
+    title: "Ut enim ad minim veniam",
+    artist: "Quis nostrud exercitation",
+    source: "Ullamco laboris",
     body: [
-      "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium."
+      "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.",
+      "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt."
     ],
     verdict: "Ipsum"
   },
   {
-    date: "2026-12-12",
-    title: "Nemo Enim Ipsam",
-    artist: "Voluptatem Quia",
-    source: "Voluptas",
+    date: "Consectetur elit",
+    title: "Neque porro quisquam est",
+    artist: "Qui dolorem ipsum",
+    source: "Quia dolor",
     body: [
-      "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet."
+      "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.",
+      "Similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio."
     ],
     verdict: "Dolor"
   }
