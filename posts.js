@@ -1,48 +1,34 @@
-// Add a new post by adding an object to the top of this list.
-// date, title, artist, source (where it was found), body (paragraphs), verdict.
+// Fake text for now. Replace with real posts when ready.
 const POSTS = [
   {
     date: "2026-12-14",
-    title: "Bar Mediterraneo",
-    artist: "Nu Genea",
-    source: "Lighthouse Records, Tokyo",
+    title: "Lorem Ipsum Dolor",
+    artist: "Sit Amet",
+    source: "Consectetur",
     body: [
-      "Neapolitan duo digging through Mediterranean disco, funk, and folk records and rebuilding them into something that grooves like it never left the dancefloor. Warm, melodic, human — the kind of record that makes a room feel like summer.",
-      "This is the lane: desert blues, Mediterranean groove, melody first. Weirdness as seasoning, never the main course."
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
     ],
-    verdict: "Landed"
+    verdict: "Lorem"
   },
   {
-    date: "2026-12-08",
-    title: "Dog Dribble",
-    artist: "Getdown Services",
-    source: "Word of mouth",
+    date: "2026-12-13",
+    title: "Excepteur Sint Occaecat",
+    artist: "Cupidatat Non",
+    source: "Proident",
     body: [
-      "Heavy rock that isn’t generic and is still masculine. The distorted, bluesy guitar is a sound you’ve heard a lot — done in a new way. Same feeling as the first time the Black Keys hit, except this actually fits now.",
-      "What I’ve been fucking missing."
+      "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium."
     ],
-    verdict: "Landed hard"
+    verdict: "Ipsum"
   },
   {
-    date: "2026-12-08",
-    title: "The Lemoine Point",
-    artist: "Blind Yeo",
-    source: "Bandcamp",
+    date: "2026-12-12",
+    title: "Nemo Enim Ipsam",
+    artist: "Voluptatem Quia",
+    source: "Voluptas",
     body: [
-      "A Cornish psych/krautrock/folk collective making trance music out of place and weather. It sounds like a coastline thinking.",
-      "Big yes."
+      "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet."
     ],
-    verdict: "Big yes"
-  },
-  {
-    date: "2026-12-08",
-    title: "Chinese American Bear",
-    artist: "Chinese American Bear",
-    source: "Bandcamp",
-    body: [
-      "A husband-and-wife fun indie pop duo. Knowing they’re married adds a whole new context — you hear the songs differently, like overhearing two people who actually like each other.",
-      "That’s the thing algorithms can’t hand you: the story that changes the hearing."
-    ],
-    verdict: "Landed"
+    verdict: "Dolor"
   }
 ];
