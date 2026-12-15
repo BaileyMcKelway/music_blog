@@ -23,6 +23,7 @@
   .artist{margin: 0 0 16px}
   p{margin: 0 0 16px}
   .meta{margin: 16px 0 0; color: #555; font-size: 14px}
+  img{display:block; width:100%; height:auto; margin:0 0 16px}
   footer{margin-top: 96px; color: #555; font-size: 14px}
 </style>
 </head>
@@ -37,6 +38,7 @@
     <article>
       <h2>${p.title}</h2>
       <p class="artist">${p.artist}</p>
+      ${p.image ? `<img src="${p.image}" alt="">` : ''}
       ${p.body.map(t => `<p>${t}</p>`).join('')}
       <p class="meta">${p.date} &middot; ${p.source}${p.verdict ? ' &middot; ' + p.verdict : ''}</p>
     </article>`).join('');
