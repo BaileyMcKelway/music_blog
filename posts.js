@@ -1,1 +1,53 @@
-Y29uc3QgUE9TVFMgPSBbCiAgewogICAgZGF0ZTogIkRlY2VtYmVyIDE0LCAyMDI2IiwKICAgIHRpdGxlOiAiQmFyIE1lZGl0ZXJyYW5lbyIsCiAgICBhcnRpc3Q6ICJOdSBHZW5lYSIsCiAgICBzb3VyY2U6ICJMaWdodGhvdXNlIFJlY29yZHMgSmFwYW4iLAogICAgYm9keTogWwogICAgICAiQSBOZWFwb2xpdGFuIGR1byBkaWdnaW5nIHRocm91Z2ggTWVkaXRlcnJhbmVhbiBkaXNjbywgZnVuaywgYW5kIGZvbGsgcmVjb3JkcyBhbmQgcmVidWlsZGluZyB0aGVtIGludG8gc29tZXRoaW5nIHRoYXQgZ3Jvb3ZlcyBsaWtlIGl0IG5ldmVyIGxlZnQgdGhlIGRhbmNlZmxvb3IuIFdhcm0sIG1lbG9kaWMsIGh1bWFuLiBUaGUga2luZCBvZiByZWNvcmQgdGhhdCBtYWtlcyBhIHJvb20gZmVlbCBsaWtlIHN1bW1lci4iLAogICAgICAiVGhpcyBpcyB0aGUgbGFuZSBJIGtlZXAgY29taW5nIGJhY2sgdG86IGdyb292ZSBhbmQgbWVsb2R5IGZpcnN0LCB3ZWlyZG5lc3MgYXMgc2Vhc29uaW5nLCBuZXZlciB0aGUgbWFpbiBjb3Vyc2UuIgogICAgXSwKICAgIGltYWdlOiAiaHR0cHM6Ly9pczEtc3NsLm16c3RhdGljLmNvbS9pbWFnZS90aHVtYi9NdXNpYzEyMi92NC9hMy8xOS9mMi9hMzE5ZjI0Ny05MzdhLTU0YmQtMWM1Yi0zN2RiZmFlMjYzMjAvODA1MzMwNzA5MTk0NS5qcGcvODAweDgwMGNjLmpwZyIsCiAgICBhbHQ6ICJCYXIgTWVkaXRlcnJhbmVvIGFsYnVtIGNvdmVyIiwKICAgIHZlcmRpY3Q6ICJMYW5kZWQiCiAgfSwKICB7CiAgICBkYXRlOiAiRGVjZW1iZXIgOCwgMjAyNiIsCiAgICB0aXRsZTogIkRvZyBEcmliYmxlIiwKICAgIGFydGlzdDogIkdldGRvd24gU2VydmljZXMiLAogICAgYm9keTogWwogICAgICAiSGVhdnkgcm9jayB0aGF0IGlzbid0IGdlbmVyaWMgYW5kIGlzIHN0aWxsIG1hc2N1bGluZS4gVGhlIGRpc3RvcnRlZCwgYmx1ZXN5IGd1aXRhciBpcyBhIHNvdW5kIEkndmUgaGVhcmQgYSBsb3QsIGRvbmUgaW4gYSBuZXcgd2F5LiBTYW1lIGZlZWxpbmcgYXMgdGhlIGZpcnN0IHRpbWUgdGhlIEJsYWNrIEtleXMgaGl0IG1lIOKAlCBub3QgdGhlIHNhbWUgZGlyZWN0aW9uLCBqdXN0IHRoYXQgZmlyc3QtaGVhcmluZyBqb2x0LiIsCiAgICAgICJXaGF0IEkndmUgYmVlbiBmdWNraW5nIG1pc3NpbmcuIgogICAgXSwKICAgIGltYWdlOiAiaHR0cHM6Ly9pLnNjZG4uY28vaW1hZ2UvYWI2NzYxNmQwMDAwYjI3MzU2ZTBkMTFlYzYwNDM5Zjc5YTM5ZTczMSIsCiAgICBhbHQ6ICJEb2cgRHJpYmJsZSBzaW5nbGUgY292ZXIiLAogICAgdmVyZGljdDogIkxhbmRlZCBoYXJkIgogIH0sCiAgewogICAgZGF0ZTogIkRlY2VtYmVyIDgsIDIwMjYiLAogICAgdGl0bGU6ICJUaGUgTGVtb2luZSBQb2ludCIsCiAgICBhcnRpc3Q6ICJCbGluZCBZZW8iLAogICAgc291cmNlOiAiQmFuZGNhbXAiLAogICAgYm9keTogWwogICAgICAiQSBDb3JuaXNoIHBzeWNoLCBrcmF1dHJvY2ssIGFuZCBmb2xrIGNvbGxlY3RpdmUgbWFraW5nIHRyYW5jZSBtdXNpYyBvdXQgb2YgcGxhY2UgYW5kIHdlYXRoZXIuIEl0IHNvdW5kcyBsaWtlIGEgY29hc3RsaW5lIHRoaW5raW5nLiIsCiAgICAgICJCaWcgeWVzLiIKICAgIF0sCiAgICBpbWFnZTogImh0dHBzOi8vaS5zY2RuLmNvL2ltYWdlL2FiNjc2MTZkMDAwMGIyNzM5MGQwNTM4ZjU5NmRjZDNmZDQ1OTEzODIiLAogICAgYWx0OiAiVGhlIExlbW9pbmUgUG9pbnQgYWxidW0gY292ZXIiLAogICAgdmVyZGljdDogIkJpZyB5ZXMiCiAgfSwKICB7CiAgICBkYXRlOiAiRGVjZW1iZXIgOCwgMjAyNiIsCiAgICB0aXRsZTogIk5vIE5vIFllYWggWWVhaCIsCiAgICBhcnRpc3Q6ICJDaGluZXNlIEFtZXJpY2FuIEJlYXIiLAogICAgc291cmNlOiAiQmFuZGNhbXAiLAogICAgYm9keTogWwogICAgICAiQSBodXNiYW5kLWFuZC13aWZlIGZ1biBpbmRpZSBwb3AgZHVvLiBLbm93aW5nIHRoZXkncmUgbWFycmllZCBhZGRzIGEgd2hvbGUgbmV3IGNvbnRleHQuIEkgaGVhciB0aGUgc29uZ3MgZGlmZmVyZW50bHksIGxpa2Ugb3ZlcmhlYXJpbmcgdHdvIHBlb3BsZSB3aG8gYWN0dWFsbHkgbGlrZSBlYWNoIG90aGVyLiIsCiAgICAgICJUaGF0J3MgdGhlIHRoaW5nIGFsZ29yaXRobXMgY2FuJ3QgaGFuZCB5b3U6IHRoZSBzdG9yeSB0aGF0IGNoYW5nZXMgdGhlIGhlYXJpbmcuIgogICAgXSwKICAgIGltYWdlOiAiaHR0cHM6Ly9pLnNjZG4uY28vaW1hZ2UvYWI2NzYxNmQwMDAwYjI3MzMyMzI1MzUzMTcyNjBhOGE5NWMzNzZiYiIsCiAgICBhbHQ6ICJObyBObyBZZWFoIFllYWggc2luZ2xlIGNvdmVyIiwKICAgIHZlcmRpY3Q6ICJMYW5kZWQiCiAgfQpdOwo=
+const POSTS = [
+  {
+    date: "December 14, 2026",
+    title: "Bar Mediterraneo",
+    artist: "Nu Genea",
+    source: "Lighthouse Records Japan",
+    body: [
+      "A Neapolitan duo digging through Mediterranean disco, funk, and folk records and rebuilding them into something that grooves like it never left the dancefloor. Warm, melodic, human. The kind of record that makes a room feel like summer.",
+      "This is the lane I keep coming back to: groove and melody first, weirdness as seasoning, never the main course."
+    ],
+    image: "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a3/19/f2/a319f247-937a-54bd-1c5b-37dbfae26320/8053307091945.jpg/800x800cc.jpg",
+    alt: "Bar Mediterraneo album cover",
+    verdict: "Landed"
+  },
+  {
+    date: "December 8, 2026",
+    title: "Dog Dribble",
+    artist: "Getdown Services",
+    body: [
+      "Heavy rock that isn't generic and is still masculine. The distorted, bluesy guitar is a sound I've heard a lot, done in a new way. Same feeling as the first time the Black Keys hit me — not the same direction, just that first-hearing jolt.",
+      "What I've been fucking missing."
+    ],
+    image: "https://i.scdn.co/image/ab67616d0000b27356e0d11ec60439f79a39e731",
+    alt: "Dog Dribble single cover",
+    verdict: "Landed hard"
+  },
+  {
+    date: "December 8, 2026",
+    title: "The Lemoine Point",
+    artist: "Blind Yeo",
+    source: "Bandcamp",
+    body: [
+      "A Cornish psych, krautrock, and folk collective making trance music out of place and weather. It sounds like a coastline thinking.",
+      "Big yes."
+    ],
+    image: "https://i.scdn.co/image/ab67616d0000b27390d0538f596dcd3fd4591382",
+    alt: "The Lemoine Point album cover",
+    verdict: "Big yes"
+  },
+  {
+    date: "December 8, 2026",
+    title: "No No Yeah Yeah",
+    artist: "Chinese American Bear",
+    source: "Bandcamp",
+    body: [
+      "A husband-and-wife fun indie pop duo. Knowing they're married adds a whole new context. I hear the songs differently, like overhearing two people who actually like each other.",
+      "That's the thing algorithms can't hand you: the story that changes the hearing."
+    ],
+    image: "https://i.scdn.co/image/ab67616d0000b2733232535317260a8a95c376bb",
+    alt: "No No Yeah Yeah single cover",
+    verdict: "Landed"
+  }
+];
