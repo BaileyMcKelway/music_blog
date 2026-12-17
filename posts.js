@@ -1,53 +1,55 @@
+// Dummy text.
 const POSTS = [
   {
-    date: "December 14, 2026",
-    title: "Bar Mediterraneo",
-    artist: "Nu Genea",
-    source: "Lighthouse Records Japan",
+    date: "Lorem ipsum",
+    title: "Lorem ipsum dolor sit amet",
+    artist: "Consectetur adipiscing elit",
+    source: "Sed do eiusmod",
     body: [
-      "A Neapolitan duo digging through Mediterranean disco, funk, and folk records and rebuilding them into something that grooves like it never left the dancefloor. Warm, melodic, human. The kind of record that makes a room feel like summer.",
-      "This is the lane I keep coming back to: groove and melody first, weirdness as seasoning, never the main course."
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
     ],
-    image: "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a3/19/f2/a319f247-937a-54bd-1c5b-37dbfae26320/8053307091945.jpg/800x800cc.jpg",
-    alt: "Bar Mediterraneo album cover",
-    verdict: "Landed"
+    image: "https://picsum.photos/seed/musicblog1/800/800",
+    alt: "",
+    verdict: "Lorem"
   },
   {
-    date: "December 8, 2026",
-    title: "Dog Dribble",
-    artist: "Getdown Services",
+    date: "Dolor sit amet",
+    title: "Ut enim ad minim veniam",
+    artist: "Quis nostrud exercitation",
+    source: "Ullamco laboris",
     body: [
-      "Heavy rock that isn't generic and is still masculine. The distorted, bluesy guitar is a sound I've heard a lot, done in a new way. Same feeling as the first time the Black Keys hit me — not the same direction, just that first-hearing jolt.",
-      "What I've been fucking missing."
+      "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.",
+      "Totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo."
     ],
-    image: "https://i.scdn.co/image/ab67616d0000b27356e0d11ec60439f79a39e731",
-    alt: "Dog Dribble single cover",
-    verdict: "Landed hard"
+    image: "https://picsum.photos/seed/musicblog2/800/800",
+    alt: "",
+    verdict: "Ipsum"
   },
   {
-    date: "December 8, 2026",
-    title: "The Lemoine Point",
-    artist: "Blind Yeo",
-    source: "Bandcamp",
+    date: "Consectetur elit",
+    title: "Nemo enim ipsam voluptatem",
+    artist: "Quia voluptas sit aspernatur",
+    source: "Aut odit aut fugit",
     body: [
-      "A Cornish psych, krautrock, and folk collective making trance music out of place and weather. It sounds like a coastline thinking.",
-      "Big yes."
+      "Sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit.",
+      "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam."
     ],
-    image: "https://i.scdn.co/image/ab67616d0000b27390d0538f596dcd3fd4591382",
-    alt: "The Lemoine Point album cover",
-    verdict: "Big yes"
+    image: "https://picsum.photos/seed/musicblog3/800/800",
+    alt: "",
+    verdict: "Dolor"
   },
   {
-    date: "December 8, 2026",
-    title: "No No Yeah Yeah",
-    artist: "Chinese American Bear",
-    source: "Bandcamp",
+    date: "Sed do eiusmod",
+    title: "Tempor incididunt ut labore",
+    artist: "Et dolore magna aliqua",
+    source: "Ut enim ad minim",
     body: [
-      "A husband-and-wife fun indie pop duo. Knowing they're married adds a whole new context. I hear the songs differently, like overhearing two people who actually like each other.",
-      "That's the thing algorithms can't hand you: the story that changes the hearing."
+      "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur.",
+      "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti."
     ],
-    image: "https://i.scdn.co/image/ab67616d0000b2733232535317260a8a95c376bb",
-    alt: "No No Yeah Yeah single cover",
-    verdict: "Landed"
+    image: "https://picsum.photos/seed/musicblog4/800/800",
+    alt: "",
+    verdict: "Amet"
   }
 ];
